@@ -1,4 +1,19 @@
-#Local AI Distillation Framework
+#Hermes Forge
+
+Extract Knowledge. Distill Intelligence. Deploy Anywhere.
+
+* Local AI
+* AI Agents
+* Multi-Agent System
+* Knowledge Distillation
+* Qwen
+* Gemma
+* Local LLM
+* Enterprise AI
+* Workflow Automation
+* OpenAI Compatible
+
+Local AI Distillation Framework
 
 Overview
 
@@ -6,7 +21,7 @@ This project explores a practical approach to transforming powerful Large Langua
 
 Rather than relying on cloud-hosted models with billions of parameters, this framework focuses on knowledge extraction, task distillation, and domain specialization, enabling organizations and developers to build efficient AI assistants that can run entirely on local hardware.
 
-⸻
+
 
 Vision
 
